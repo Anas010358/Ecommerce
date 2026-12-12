@@ -1,0 +1,147 @@
+/* =========================================================
+   Checkout Page - Responsive
+   الملف ده بيتحمّل بعد style.css، ومفيهوش أي حاجة عن الهيدر
+   أو السلة أو الفوتر (دول مظبوطين في style.css).
+   كل القواعد جوه media queries، يعني شكل اللابتوب زي ما هو.
+   ========================================================= */
+
+
+/* ---------- 992px وأقل: العمودين يبقوا تحت بعض ---------- */
+@media (max-width: 992px) {
+
+    /* الهيدر بقى أطول لأن خانة البحث نزلت سطر لوحدها */
+    .checkout {
+        margin: 250px 0 60px;
+    }
+
+    .checkout .container {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 25px;
+    }
+
+    .checkout .ordersummary,
+    .checkout .input-info {
+        width: 100%;
+    }
+
+    /* لو السلة فاضية، الصندوق ميفضلش فاضي بطول 350px */
+    .checkout .ordersummary .items {
+        height: auto;
+        max-height: 350px;
+    }
+}
+
+
+/* ---------- 768px وأقل ---------- */
+@media (max-width: 768px) {
+
+    .checkout .ordersummary h1 {
+        font-size: 20px;
+        padding: 15px 0;
+        margin-bottom: 15px;
+    }
+
+    /* المنتج في الطلب: ارتفاع تلقائي بدل 125px ثابتة */
+    .checkout .ordersummary .item-cart {
+        height: auto;
+        padding: 12px 0;
+        gap: 12px;
+    }
+
+    .checkout .ordersummary .item-cart .image-name {
+        gap: 12px;
+    }
+
+    .checkout .ordersummary .item-cart .image-name img {
+        width: 65px;
+    }
+
+    .checkout .ordersummary .item-cart .image-name h4 {
+        font-size: 13px;
+    }
+
+    .checkout .ordersummary .bottom-summary .shop-table p,
+    .checkout .ordersummary .bottom-summary .shop-table span {
+        font-size: 17px;
+    }
+
+    .checkout .ordersummary .bottom-summary .btn-div {
+        padding: 20px 0;
+    }
+
+    .checkout .ordersummary .bottom-summary .btn-div button {
+        font-size: 16px;
+        padding: 13px 0;
+    }
+
+    .checkout .input-info h2 {
+        font-size: 18px;
+        padding: 10px 15px;
+    }
+
+    .checkout .input-info .inputs {
+        padding: 12px 15px;
+    }
+
+    /* 16px مهمة: أقل من كده الآيفون بيعمل زوم لوحده وقت الكتابة */
+    .checkout .input-info .inputs input {
+        padding: 13px 10px;
+        margin: 6px 0 18px;
+        font-size: 16px;
+    }
+
+    .checkout .input-info .coupon .btn-coupon button {
+        width: 70%;
+        font-size: 16px;
+    }
+}
+
+
+/* ---------- 480px وأقل ---------- */
+@media (max-width: 480px) {
+
+    .checkout {
+        margin: 240px 0 40px;
+    }
+
+    .checkout .ordersummary {
+        padding: 0 12px;
+    }
+
+    .checkout .ordersummary .item-cart .image-name img {
+        width: 55px;
+    }
+
+    .checkout .ordersummary .item-cart .image-name .quantity-control button {
+        width: 26px;
+        height: 26px;
+        font-size: 17px;
+    }
+
+    .checkout .ordersummary .item-cart .image-name .quantity-control span {
+        font-size: 15px;
+        min-width: 34px;
+    }
+
+    .checkout .ordersummary .item-cart .delete-item i {
+        font-size: 18px;
+    }
+
+    .checkout .input-info .coupon .btn-coupon button {
+        width: 100%;
+    }
+}
+
+
+/* ---------- 340px وأقل ---------- */
+@media (max-width: 340px) {
+
+    .checkout .ordersummary .item-cart .image-name img {
+        width: 45px;
+    }
+
+    .checkout .ordersummary .item-cart .image-name h4 {
+        font-size: 12px;
+    }
+}
